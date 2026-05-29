@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Sanjay S - AI & Data Science Student and Machine Learning Enthusiast specializing in ML, Deep Learning, IoT, and Smart Solutions.">
+    <meta name="keywords" content="Sanjay S, AI, Data Science, Machine Learning, Deep Learning, IoT, Portfolio, Hindusthan Institute of Technology, Web Developer, ESP32">
+    <meta name="author" content="Sanjay S">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sanjay S | AI & Data Science Portfolio">
+    <meta property="og:description" content="Explore my projects, skills, certifications, and experience in Artificial Intelligence, Machine Learning, and IoT.">
+    <meta property="og:image" content="assets/ai_tech.png">
+    
+    <title>Sanjay S | AI & Data Science Student | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="glow-ring">
+                <div class="ring-core"></div>
+            </div>
+            <h2 class="preloader-title">INITIALIZING AI SYSTEM</h2>
+            <div class="progress-bar-container">
+                <div id="preloader-progress" class="progress-bar-fill"></div>
+            </div>
+            <p id="preloader-percent" class="preloader-percentage">0%</p>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div id="scroll-progress" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Floating Social Media Icons -->
+    <div class="floating-socials">
+        <a href="https://github.com" target="_blank" aria-label="GitHub" class="social-icon-btn">
+            <i data-lucide="github"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="social-icon-btn">
+            <i data-lucide="linkedin"></i>
+        </a>
+        <a href="mailto:sanjaydesign2005@gmail.com" aria-label="Email" class="social-icon-btn">
+            <i data-lucide="mail"></i>
+        </a>
+        <a href="tel:+918754608616" aria-label="Phone" class="social-icon-btn">
+            <i data-lucide="phone"></i>
+        </a>
+    </div>
+
+    <!-- Floating Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Back to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Header / Navigation Bar -->
+    <header class="main-header">
+        <nav class="nav-container">
+            <a href="#" class="logo-link">
+                <span class="logo-code">&lt;</span>
+                <span class="logo-text">Sanjay<span class="dot">.S</span></span>
+                <span class="logo-code">/&gt;</span>
+            </a>
+            
+            <!-- Desktop Nav Menu -->
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Nav Toggle -->
+            <button class="mobile-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <!-- Interactive AI Particles Background Canvas -->
+        <canvas id="neural-canvas" class="hero-canvas"></canvas>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-tag-glow">
+                    <span class="pulse-dot"></span>
+                    <span class="glow-tag-text">AVAILABLE FOR OPPORTUNITIES</span>
+                </div>
+                
+                <h1 class="hero-greeting">Hi, I am</h1>
+                <h2 class="hero-name">Sanjay S</h2>
+                
+                <!-- Typing role element -->
+                <div class="hero-role-wrapper">
+                    <span class="hero-role-label">I'm a </span>
+                    <span id="typing-text" class="hero-role-text">AI & Data Science Student</span><span class="typing-cursor">|</span>
+                </div>
+                
+                <p class="hero-tagline">
+                    Passionate about Artificial Intelligence, Machine Learning, IoT, and Building Innovative Smart Solutions.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="assets/resume.pdf" download="Sanjay_S_Resume.pdf" class="btn btn-secondary">
+                        <i data-lucide="download"></i>
+                        <span>Download Resume</span>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Contact Me</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-illustration">
+                <div class="image-frame-container">
+                    <div class="glow-bg"></div>
+                    <img src="assets/ai_tech.png" alt="Artificial Intelligence futuristic network illustration" class="illustration-image">
+                    
+                    <!-- Decorative Floating Badges -->
+                    <div class="floating-badge badge-1">
+                        <i data-lucide="brain-circuit" class="pulse-rotate"></i>
+                        <span>Deep Learning</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i data-lucide="cpu" class="slow-rotate"></i>
+                        <span>IoT & ESP32</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll Down">
+                <div class="mouse-icon">
+                    <div class="mouse-wheel"></div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about-section">
+        <div class="section-bg-glow"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">01 // OVERVIEW</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <h3 class="about-lead">
+                        Driving smart solutions through advanced analytics and intelligent engineering.
+                    </h3>
+                    <p class="about-paragraph">
+                        Motivated Artificial Intelligence and Data Science student with strong interest in Machine Learning, Deep Learning, IoT, and Data Analytics. Skilled in developing intelligent systems and solving real-world problems through innovative technologies.
+                    </p>
+                    <p class="about-paragraph">
+                        My academic path at Hindusthan Institute of Technology has grounded me in strong analytical methodologies, while my practical work bridges software-based Neural Networks with hardware-level microcontrollers like the ESP32. I thrive at the intersection of data-driven intelligence and connected physical computing.
+                    </p>
+                    
+                    <div class="about-details-list">
+                        <div class="detail-item">
+                            <i data-lucide="map-pin"></i>
+                            <div class="detail-info">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Hosur, Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i data-lucide="mail"></i>
+                            <div class="detail-info">
+                                <span class="detail-label">Direct Email</span>
+                                <a href="mailto:sanjaydesign2005@gmail.com" class="detail-val link-hover">sanjaydesign2005@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-cards-container">
+                    <!-- Glass Education Card -->
+                    <div class="glass-card about-card hover-glow float-loop-1">
+                        <div class="card-icon-container">
+                            <i data-lucide="graduation-cap" class="pulse-rotate"></i>
+                        </div>
+                        <h4 class="card-heading">Education</h4>
+                        <p class="card-text-primary">Hindusthan Institute of Technology</p>
+                        <p class="card-text-secondary">B.Tech - Artificial Intelligence and Data Science</p>
+                        <div class="card-highlight-badge">CGPA: 8.5+</div>
+                    </div>
+                    
+                    <!-- Quick Stats Grid -->
+                    <div class="quick-stats-grid">
+                        <div class="glass-card stat-card text-center hover-glow float-loop-2">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Internships Done</span>
+                        </div>
+                        <div class="glass-card stat-card text-center hover-glow float-loop-1">
+                            <span class="stat-number">8.5+</span>
+                            <span class="stat-label">Academic CGPA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">02 // CAPABILITIES</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- ML & Deep Learning Card -->
+                <div class="glass-card skill-category-card hover-glow float-loop-1">
+                    <div class="skill-category-header">
+                        <i data-lucide="brain" class="pulse-rotate"></i>
+                        <h3>AI & Intelligent Core</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Machine Learning</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Deep Learning</span>
+                                <span class="skill-pct">85%</span>
+                            </div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Convolutional Neural Networks (CNN)</span>
+                                <span class="skill-pct">80%</span>
+                            </div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data & Analytics Card -->
+                <div class="glass-card skill-category-card hover-glow float-loop-2">
+                    <div class="skill-category-header">
+                        <i data-lucide="database"></i>
+                        <h3>Data Science & Tech</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Data Science</span>
+                                <span class="skill-pct">85%</span>
+                            </div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Data Analytics</span>
+                                <span class="skill-pct">80%</span>
+                            </div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python Programming</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IoT & Microcontrollers Card -->
+                <div class="glass-card skill-category-card hover-glow float-loop-1">
+                    <div class="skill-category-header">
+                        <i data-lucide="cpu" class="slow-rotate"></i>
+                        <h3>IoT & Physical Computing</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Internet of Things (IoT)</span>
+                                <span class="skill-pct">85%</span>
+                            </div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">ESP32 Development</span>
+                                <span class="skill-pct">80%</span>
+                            </div>
+                            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional & Soft Skills -->
+                <div class="glass-card skill-category-card hover-glow float-loop-2">
+                    <div class="skill-category-header">
+                        <i data-lucide="users"></i>
+                        <h3>Professional Qualities</h3>
+                    </div>
+                    <div class="skill-badges-container">
+                        <span class="skill-badge pulse-glow-badge"><i data-lucide="check-circle-2"></i> Problem Solving</span>
+                        <span class="skill-badge pulse-glow-badge"><i data-lucide="check-circle-2"></i> Team Leadership</span>
+                        <span class="skill-badge pulse-glow-badge"><i data-lucide="check-circle-2"></i> Project Management</span>
+                        <span class="skill-badge pulse-glow-badge"><i data-lucide="check-circle-2"></i> System Design</span>
+                        <span class="skill-badge pulse-glow-badge"><i data-lucide="check-circle-2"></i> Analytical Thinking</span>
+                        <span class="skill-badge pulse-glow-badge"><i data-lucide="check-circle-2"></i> Innovation-Driven</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+        <div class="section-bg-glow"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">03 // HISTORY</span>
+                <h2 class="section-title">Experience</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item timeline-left">
+                    <div class="timeline-node">
+                        <i data-lucide="briefcase"></i>
+                    </div>
+                    <div class="glass-card timeline-card hover-glow">
+                        <div class="timeline-header">
+                            <span class="timeline-period">Recent</span>
+                            <h3 class="timeline-role">Data Science Intern</h3>
+                            <h4 class="timeline-company">Accent Techno Soft</h4>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>Worked on data cleaning, structuring, and exploratory analysis utilizing Python pandas and numpy libraries.</li>
+                            <li>Assisted in building predictive models, optimizing baseline parameters to improve inference quality.</li>
+                            <li>Synthesized visual analytical reports translating metrics into actionable business insights.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item timeline-right">
+                    <div class="timeline-node">
+                        <i data-lucide="briefcase"></i>
+                    </div>
+                    <div class="glass-card timeline-card hover-glow">
+                        <div class="timeline-header">
+                            <span class="timeline-period">Completed</span>
+                            <h3 class="timeline-role">Machine Learning Intern</h3>
+                            <h4 class="timeline-company">App Innovation</h4>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>Developed neural network models and integrated CNN classifiers for image detection pipelines.</li>
+                            <li>Preprocessed complex datasets, engineered robust features, and trained ML pipelines.</li>
+                            <li>Gained hands-on understanding of model deployment cycles, accuracy evaluation, and debugging patterns.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">04 // INNOVATION</span>
+                <h2 class="section-title">Projects Showcase</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <!-- Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Systems</button>
+                <button class="filter-btn" data-filter="ai-ml">AI & ML Pipelines</button>
+                <button class="filter-btn" data-filter="iot">IoT & Embedded</button>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="glass-card project-card hover-glow float-loop-1" data-category="iot">
+                    <div class="project-header-img">
+                        <div class="project-overlay-glow"></div>
+                        <div class="project-icon-top">
+                            <i data-lucide="home" class="pulse-rotate"></i>
+                        </div>
+                        <div class="tech-stack-row">
+                            <span class="tech-tag">ESP32</span>
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">Wi-Fi</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Smart Home Automation System Using ESP32 & IoT</h3>
+                        <p class="project-desc">
+                            A connected physical computing system creating centralized, remote control over home electrical nodes with localized logic and real-time statuses.
+                        </p>
+                        <ul class="project-features">
+                            <li><i data-lucide="check" class="check-icon"></i> Remote appliance control over secure server</li>
+                            <li><i data-lucide="check" class="check-icon"></i> ESP32 with dedicated Wi-Fi connectivity</li>
+                            <li><i data-lucide="check" class="check-icon"></i> Real-time monitoring and analytics dashboard</li>
+                            <li><i data-lucide="check" class="check-icon"></i> Energy-efficient automated offline scheduler</li>
+                        </ul>
+                        <div class="project-actions">
+                            <a href="https://github.com" target="_blank" class="btn btn-sm btn-secondary">
+                                <i data-lucide="github"></i>
+                                <span>Code Repository</span>
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline demo-btn">
+                                <i data-lucide="external-link"></i>
+                                <span>Live Dashboard</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card project-card hover-glow float-loop-2" data-category="ai-ml">
+                    <div class="project-header-img py-project">
+                        <div class="project-overlay-glow"></div>
+                        <div class="project-icon-top">
+                            <i data-lucide="brain-circuit" class="slow-rotate"></i>
+                        </div>
+                        <div class="tech-stack-row">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">CNN</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Scikit-Learn</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Hybrid Prediction System Using ML and CNN</h3>
+                        <p class="project-desc">
+                            An advanced hybrid neural architecture combining traditional feature-based machine learning with Deep Convolutional Neural Networks (CNN) for state-of-the-art accuracy.
+                        </p>
+                        <ul class="project-features">
+                            <li><i data-lucide="check" class="check-icon"></i> Automated multi-stage data preprocessing</li>
+                            <li><i data-lucide="check" class="check-icon"></i> Optimized convolutional feature extraction</li>
+                            <li><i data-lucide="check" class="check-icon"></i> Ensemble model training and validation</li>
+                            <li><i data-lucide="check" class="check-icon"></i> High-resolution accuracy & prediction analysis</li>
+                        </ul>
+                        <div class="project-actions">
+                            <a href="https://github.com" target="_blank" class="btn btn-sm btn-secondary">
+                                <i data-lucide="github"></i>
+                                <span>Code Repository</span>
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline demo-btn">
+                                <i data-lucide="play"></i>
+                                <span>Model Sandbox</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section id="certifications" class="section cert-section">
+        <div class="section-bg-glow"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">05 // VERIFICATION</span>
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="certs-grid">
+                <!-- Certificate 1 -->
+                <div class="glass-card cert-card hover-glow float-loop-1">
+                    <div class="cert-icon">
+                        <i data-lucide="award" class="pulse-rotate"></i>
+                    </div>
+                    <h3 class="cert-title">Claude Developer Certification</h3>
+                    <p class="cert-issuer">Anthropic API Expertise</p>
+                    <p class="cert-desc">Demonstrated skills in implementing prompt engineering frameworks, token optimizations, and integrating Claude systems.</p>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="glass-card cert-card hover-glow float-loop-2">
+                    <div class="cert-icon">
+                        <i data-lucide="award" class="slow-rotate"></i>
+                    </div>
+                    <h3 class="cert-title">Gemini Developer Certification</h3>
+                    <p class="cert-issuer">Google AI Studio & Vertex AI</p>
+                    <p class="cert-desc">Proficiency in multimodal application designs, function calling integration, and leveraging Gemini architectures.</p>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="glass-card cert-card hover-glow float-loop-1">
+                    <div class="cert-icon">
+                        <i data-lucide="award" class="pulse-rotate"></i>
+                    </div>
+                    <h3 class="cert-title">Google Deep Learning Skills</h3>
+                    <p class="cert-issuer">Google Cloud / Qwiklabs</p>
+                    <p class="cert-desc">Hands-on mastery of tensor computation, deep feedforward networks, optimization methods, and training frameworks.</p>
+                </div>
+            </div>
+
+            <!-- Internship Highlights Badge Box -->
+            <div class="intern-badge-card glass-card text-center hover-glow mt-2">
+                <div class="intern-badge-icon">
+                    <i data-lucide="check-square"></i>
+                </div>
+                <h3>Milestone Achievements</h3>
+                <p>Successfully completed professional, industry-vetted internship training tracks in both <strong>Data Science</strong> and <strong>Machine Learning</strong>, solving real-world production datasets and workflow cases.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities, Interests, Languages Split Section -->
+    <section id="activities" class="section activities-section">
+        <div class="container">
+            <div class="split-three-grid">
+                <!-- Activities Card -->
+                <div class="glass-card split-col hover-glow float-loop-2">
+                    <div class="split-header">
+                        <i data-lucide="users" class="pulse-rotate"></i>
+                        <h3>Core Activities</h3>
+                    </div>
+                    <ul class="bullet-list">
+                        <li>
+                            <i data-lucide="terminal"></i>
+                            <div>
+                                <strong>Technical Workshops</strong>
+                                <p>Participated in specialized AI, Cloud and IoT training seminars.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i data-lucide="trophy"></i>
+                            <div>
+                                <strong>Symposiums & Hackathons</strong>
+                                <p>Attended technical engineering competitions and problem-solving events.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Interests Card -->
+                <div class="glass-card split-col hover-glow float-loop-1">
+                    <div class="split-header">
+                        <i data-lucide="heart" class="pulse-rotate"></i>
+                        <h3>Interests</h3>
+                    </div>
+                    <div class="interests-tags">
+                        <span class="interest-tag"><i data-lucide="chevron-right"></i> Artificial Intelligence</span>
+                        <span class="interest-tag"><i data-lucide="chevron-right"></i> Emerging Technologies</span>
+                        <span class="interest-tag"><i data-lucide="palette"></i> Drawing Portraits</span>
+                        <span class="interest-tag"><i data-lucide="chevron-right"></i> Embedded Systems</span>
+                    </div>
+                </div>
+
+                <!-- Languages Card -->
+                <div class="glass-card split-col hover-glow float-loop-2">
+                    <div class="split-header">
+                        <i data-lucide="languages" class="slow-rotate"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="languages-container">
+                        <div class="lang-item">
+                            <div class="lang-info">
+                                <strong>English</strong>
+                                <span>Professional</span>
+                            </div>
+                            <div class="lang-circles">
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                                <span class="circle-empty"></span>
+                            </div>
+                        </div>
+                        <div class="lang-item">
+                            <div class="lang-info">
+                                <strong>Tamil</strong>
+                                <span>Native / Bilingual</span>
+                            </div>
+                            <div class="lang-circles">
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                            </div>
+                        </div>
+                        <div class="lang-item">
+                            <div class="lang-info">
+                                <strong>Hindi</strong>
+                                <span>Conversational</span>
+                            </div>
+                            <div class="lang-circles">
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                                <span class="circle-fill"></span>
+                                <span class="circle-empty"></span>
+                                <span class="circle-empty"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-bg-glow"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">06 // CONNECTION</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-channels">
+                    <h3 class="contact-tagline">Let's discuss smart ideas or building future intelligent systems together.</h3>
+                    <p class="contact-sub">Have an interesting project, internship opportunity, or technical query? Write directly or use the contact channels.</p>
+                    
+                    <div class="channel-list">
+                        <!-- Direct Email -->
+                        <div class="channel-card glass-card hover-glow">
+                            <div class="channel-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="channel-details">
+                                <span class="channel-label">Email Address</span>
+                                <a href="mailto:sanjaydesign2005@gmail.com" class="channel-val">sanjaydesign2005@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Direct Phone -->
+                        <div class="channel-card glass-card hover-glow">
+                            <div class="channel-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="channel-details">
+                                <span class="channel-label">Phone Number</span>
+                                <a href="tel:+918754608616" class="channel-val">+91 8754608616</a>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="channel-card glass-card hover-glow">
+                            <div class="channel-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="channel-details">
+                                <span class="channel-label">Academic Station</span>
+                                <span class="channel-val">Coimbatore / Hosur, TN</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Card -->
+                <div class="glass-card contact-form-card hover-glow">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" " class="form-input">
+                                <label for="form-name" class="form-label">Full Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" " class="form-input">
+                                <label for="form-email" class="form-label">Email Address</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="form-subject" required placeholder=" " class="form-input">
+                            <label for="form-subject" class="form-label">Subject Title</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="form-message" required placeholder=" " rows="5" class="form-input"></textarea>
+                            <label for="form-message" class="form-label">Message Details</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Transmit Message</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <a href="#" class="logo-link">
+                <span class="logo-code">&lt;</span>
+                <span class="logo-text">Sanjay<span class="dot">.S</span></span>
+                <span class="logo-code">/&gt;</span>
+            </a>
+            <p class="footer-copy">
+                &copy; <span id="current-year">2026</span> Sanjay S. All rights reserved.
+            </p>
+            <p class="footer-signature">Designed and Developed by Sanjay S</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast" class="toast-notification">
+        <div class="toast-body">
+            <i data-lucide="check-circle" class="toast-icon"></i>
+            <div class="toast-text-box">
+                <strong class="toast-title">Transmission Success</strong>
+                <p class="toast-msg">Message successfully saved!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Motion One CDN (Vanilla JS companion to Framer Motion) -->
+    <script src="https://cdn.jsdelivr.net/npm/@motionone/dom@10.12.0/dist/motion.min.js"></script>
+    
+    <!-- Custom Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>
